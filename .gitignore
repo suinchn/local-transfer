@@ -1,0 +1,32 @@
+# 打包产物 / 运行时数据
+dist/
+build/
+_build_tmp/
+__pycache__/
+*.pyc
+received_files/
+
+# 日志 / 调试
+ip_debug.log
+传输工具_错误.log
+*.log
+
+# 本地配置 / 凭据 / 配对信息
+nas_path.txt
+pairing_code.txt
+*.txt
+
+# 历史备份与反汇编底稿（含旧版 NAS 凭据，禁止入库）
+main_original.py
+main_1208_含NAS备份.py
+main_2026*.py
+main_backup_*.py
+_stage*.py
+_orig_*.html
+_orig_*.txt
+_str*.txt
+_m_new.html
+_pc_new.html
+
+# 交班文档（内部使用，不对外）
+交班文档_GitHub发布.md
